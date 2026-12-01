@@ -34,7 +34,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             })};`
           }}
         />
-        <script defer src="https://grameee.org/auth.js?v=20260614a"></script>
+        <script defer src="https://grameee.org/auth.js?v=20261201auth2"></script>
       </head>
       <body data-gre-surface={surface.slug}>
         <div id="grameeeShellSlot" suppressHydrationWarning />
